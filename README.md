@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Manjunath</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?lines=AI%2FML+Developer;Generative+AI+%26+Agentic+AI;LLMOps+%26+MLOps&center=true&width=500" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?lines=AI+Engineer;Generative+AI+%26+Agentic+AI;&center=true&width=500" alt="Typing intro" />
 </p>
 
 ## 🚀 About Me
@@ -52,11 +52,6 @@ I build with Python across machine learning, deep learning, generative AI and ag
 
 VS Code, Git, GitHub, Node.js, npm, Anaconda, Google Colab, MySQL, DBeaver, n8n, OpenClaw, Kaggle, UCI ML Repository
 </details>
-
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=USERNAME&theme=tokyonight" alt="GitHub streak" />
-</p>
 
 ## 📌 Featured Projects
 - [Project name](https://github.com/USERNAME/repo): what it does in one line

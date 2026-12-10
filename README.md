@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Manjunath</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?lines=AI+Engineer;Generative+AI+%26+Agentic+AI;&center=true&width=500" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?lines=AI+Engineer;Generative+AI+Engineer;+Agentic+AI+Engineer;&center=true&width=500" alt="Typing intro" />
 </p>
 
 ## 🚀 About Me

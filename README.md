@@ -54,4 +54,4 @@ VS Code, Git, GitHub, Node.js, npm, Anaconda, Google Colab, MySQL, DBeaver, n8n,
 </details>
 
 ## 📌 Featured Projects
-- [Project name](https://github.com/USERNAME/repo): what it does in one line
+- [](https://github.com/manjunath0609/resume_mentioned_projects):

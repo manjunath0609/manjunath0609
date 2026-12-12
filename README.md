@@ -54,4 +54,4 @@ VS Code, Git, GitHub, Node.js, npm, Anaconda, Google Colab, MySQL, DBeaver, n8n,
 </details>
 
 ## 📌 Featured Projects
-- [resume_mentioned_projects](https://github.com/manjunath0609/resume_mentioned_projects)
+- [Resume_Mentioned_Projects](https://github.com/manjunath0609/resume_mentioned_projects)
